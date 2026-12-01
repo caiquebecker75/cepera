@@ -31,23 +31,24 @@
 <body>
 <header>
   <img src="assets/brand/cep-logo.png" alt="Cepêra">
-  <span class="tag">Volumetria conceitual</span>
+  <span class="tag">Peças do projeto</span>
   <img src="assets/brand/75lab-lime.png" alt="75 LAB">
 </header>
 <h1>Veja no <em>seu espaço</em></h1>
 <p class="note" id="desc"></p>
 <nav class="tabs" aria-label="Configurações">
-  <a href="?m=a" data-m="a">A · Experiência</a><a href="?m=b" data-m="b">B · Presença</a><a href="?m=c" data-m="c">C · Essencial</a>
+  <a href="?m=a" data-m="a">A · Display maior</a><a href="?m=b" data-m="b">B · Display ilha</a><a href="?m=c" data-m="c">C · Faixa</a><a href="?m=d" data-m="d">+ Satélite</a>
 </nav>
 <model-viewer id="mv" camera-controls touch-action="pan-y" auto-rotate shadow-intensity="1.1" exposure="1.05" environment-image="neutral"
   ar ar-modes="webxr scene-viewer quick-look" ar-placement="floor" ar-scale="fixed" camera-orbit="28deg 76deg auto">
   <button slot="ar-button" class="arb">▣ Ver no seu espaço</button>
 </model-viewer>
-<footer>Modelo para discussão: medidas, materiais, carga e estabilidade dependem de levantamento e protótipo. Se o aparelho não suportar AR, gire e aproxime o modelo em 3D. · <a href="./">voltar à apresentação</a></footer>
+<footer>Peças em medida real; material, carga e montagem se confirmam no protótipo. Se o aparelho não suportar AR, gire e aproxime o modelo em 3D. · <a href="./">voltar à apresentação</a></footer>
 <script>
-  const M={a:['assets/models/modulo-a-experiencia.glb','Configuração A · módulo de chão (≈ 72 × 46 × 186 cm) com testeira, cartela de ocasião e régua.'],
-           b:['assets/models/modulo-b-presenca.glb','Configuração B · expositor compacto (≈ 50 × 34 × 142 cm) para lojas com espaço intermediário.'],
-           c:['assets/models/modulo-c-essencial.glb','Configuração C · kit de gôndola com régua, porta-preço, cartela e stopper.']};
+  const M={a:['assets/models/cep-p02-display-maior.glb','A · Display maior (75 × 36 × 155 cm): 6 células de papelão em favo, 48 frascos, testeira com frango, logo e salada.'],
+           b:['assets/models/cep-p01-display-ilha.glb','B · Display ilha (52 × 36 × 142 cm): 4 células vazadas, 32 frascos, frango de um lado e salada do outro.'],
+           c:['assets/models/cep-p04-faixa-gondola.glb','C · Faixa de gôndola com meio prato e 2 stoppers em forma de frasco, no trilho de preço.'],
+           d:['assets/models/cep-p03-satelite-cross.glb','Satélite cross-category (75 × Ø46 × 152 cm): base de aço e pequenos favos de polionda, 4 frascos por lado.']};
   const k=(new URLSearchParams(location.search).get('m')||'a').toLowerCase(); const m=M[k]||M.a;
   const mv=document.getElementById('mv'); mv.src=m[0]; mv.alt=m[1]; document.getElementById('desc').textContent=m[1];
   document.querySelectorAll('.tabs a').forEach(a=>a.classList.toggle('on',a.dataset.m===(M[k]?k:'a')));

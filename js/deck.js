@@ -205,9 +205,10 @@
   /* ---------- 3D / AR (carregado sob demanda) ---------- */
   const idx3d = slides.findIndex(s => s.hasAttribute('data-3d'));
   const MODELS = {
-    a: { src: ROOT + 'assets/models/modulo-a-experiencia.glb', dim: 'Módulo de chão<br>≈ 72 × 46 × 186 cm', alt: 'Configuração A, módulo de chão com testeira e cartela de ocasião' },
-    b: { src: ROOT + 'assets/models/modulo-b-presenca.glb', dim: 'Expositor compacto<br>≈ 50 × 34 × 142 cm', alt: 'Configuração B, expositor compacto' },
-    c: { src: ROOT + 'assets/models/modulo-c-essencial.glb', dim: 'Kit de gôndola<br>régua · porta-preço · stopper', alt: 'Configuração C, kit de gôndola com régua, porta-preço e stopper' }
+    a: { src: ROOT + 'assets/models/cep-p02-display-maior.glb', dim: 'Display maior<br>75 × 36 × 155 cm · 48 frascos', alt: 'P02 display maior de papelão em favo, com 6 células e testeira de frango, logo e salada' },
+    b: { src: ROOT + 'assets/models/cep-p01-display-ilha.glb', dim: 'Display ilha<br>52 × 36 × 142 cm · 32 frascos', alt: 'P01 display ilha de papelão em favo, frango de um lado e salada do outro' },
+    c: { src: ROOT + 'assets/models/cep-p04-faixa-gondola.glb', dim: 'Faixa de gôndola + stoppers<br>faixa 90 cm · stoppers 17 × 32 cm', alt: 'P04 faixa de gôndola com meio prato e dois stoppers em forma de frasco' },
+    d: { src: ROOT + 'assets/models/cep-p03-satelite-cross.glb', dim: 'Satélite cross-category<br>75 × Ø46 × 152 cm · 8 frascos', alt: 'P03 satélite com base de aço e pequenos favos de polionda' }
   };
   let mvLoaded = false, mv = null;
   function loadMV() {
