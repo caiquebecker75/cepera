@@ -3,7 +3,22 @@
 Apresentação HTML do **Planejamento Estratégico 75LAB × Cepêra**: ocasião de consumo, exposição modular, execução de campo e mensuração, com **Mostarda com Mel 400 g** como produto demonstrador (hipótese a validar).
 
 - **Abrir:** `cepera/index.html` (site estático, sem build)
-- **AR no celular:** `cepera/ar.html?m=a|b|c`
+- **AR no celular:** `cepera/ar.html?m=a|b|c|d` (A display maior · B display ilha · C faixa de gôndola · D satélite)
+
+## Atualização de 1º/12/2026 · peças aprovadas
+
+A solução agora mostra as 4 peças aprovadas no 3D, sem KV, com a frase que a Cepêra usa hoje, **O sabor que vai com tudo!**:
+
+- **P01 display ilha:** papelão, 32 frascos.
+- **P02 display maior:** papelão, 48 frascos.
+- **P03 satélite cross-category:** polionda e aço, 8 frascos.
+- **P04 faixa de gôndola + stoppers.**
+
+O que mudou:
+
+- Entraram 5 telas novas: uma visão geral e uma tela para cada peça.
+- O ecossistema, a tela de 3D e AR, os clusters e a vista explodida foram refeitos com as peças.
+- O QR para o shopper saiu. Fica só a etiqueta da promotoria (QR + NFC + ID).
 
 ## Narrativa
 
@@ -40,7 +55,8 @@ cepera/
   vendor/               model-viewer 3.5.0 e qrcode-generator 1.4.4 (cópias locais)
   assets/brand/         logos Cepêra e 75LAB, grafismo concêntrico, favicon
   assets/images/        fotos de produto e receitas (cepera.com.br) e texturas do conceito
-  assets/models/        GLB conceituais das configurações A, B e C
+  assets/models/        GLB das 4 peças aprovadas (cep-p01…p04); os modulo-a/b/c antigos ficaram só como histórico
+  assets/images/pecas/  renders finais das peças (Blender, 128 amostras) e vista explodida
   assets/fonts/         woff2
   tools/build_models.py gera os GLB e as texturas (python3 + numpy + pillow)
 ```

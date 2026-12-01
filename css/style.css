@@ -1203,3 +1203,37 @@ body.flow .slide{padding:84px 18px 56px}
   body.flow .mkt-big .num{font-size:96px}
 }
 body.flow .slide.opening{padding:0}
+
+
+/* ---------- R02 · peças aprovadas (01/12/2026): visão geral, uma tela por peça, clusters e vista explodida com render ---------- */
+.pcs{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:28px}
+.pc{margin:0;display:grid;gap:14px;min-width:0}
+.pc img{width:100%;height:470px;object-fit:cover;border-radius:18px;background:var(--bg2);border:1px solid var(--line);cursor:zoom-in;display:block}
+.pc figcaption{display:grid;gap:4px}
+.pc .pc-n{font-family:var(--f-mono);font-size:12.5px;letter-spacing:.18em;color:var(--yellow)}
+.pc b{font-family:var(--f-head);font-weight:600;font-size:26px;line-height:1.1;letter-spacing:-.01em}
+.pc small{font-size:15px;color:var(--muted);line-height:1.35}
+.pz{display:grid;gap:22px;margin-top:22px;height:600px}
+.pz > div{min-width:0;min-height:0}
+.pz figure{margin:0;position:relative;height:100%;min-height:0}
+.pz img{width:100%;height:100%;object-fit:cover;border-radius:18px;background:var(--bg2);border:1px solid var(--line);display:block;cursor:zoom-in}
+.pz figcaption{position:absolute;left:14px;bottom:12px;font-family:var(--f-mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--warm);background:rgba(20,11,6,.66);padding:6px 10px;border-radius:99px;pointer-events:none}
+.pz-side{display:flex;flex-direction:column;gap:18px}
+.pz-side figure{flex:1;height:auto}
+.pz-spec{display:grid;grid-template-columns:auto 1fr;gap:10px 16px;margin:0;font-size:16.5px;line-height:1.35}
+.pz-spec dt{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);padding-top:4px}
+.pz-spec dd{margin:0;color:var(--muted)}
+.cl .vis .cl-img{height:100%;width:auto;max-width:100%;object-fit:contain;border-radius:12px;cursor:zoom-in}
+.expl-img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;cursor:zoom-in}
+.expl-vis .expl-ov{position:absolute;inset:0;pointer-events:none}
+.expl-ov .xo-n{font-family:var(--f-head);font-weight:600;font-size:30px;fill:#3d1f0c}
+.expl-ov .xo-t{font-family:var(--f-text);font-size:22px;fill:#5a4636}
+.expl-img{border-radius:18px}
+body.flow .pcs{grid-template-columns:1fr 1fr}
+body.flow .pc img{height:auto;aspect-ratio:4/5}
+body.flow .pz{grid-template-columns:1fr !important;height:auto}
+body.flow .pz figure{height:auto}
+body.flow .pz img{height:auto}
+body.flow .pz-side figure{flex:none}
+body.flow .expl-ov .xo-n{font-size:40px} body.flow .expl-ov .xo-t{font-size:28px}
+.clus{align-items:start}
