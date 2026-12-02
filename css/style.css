@@ -1237,3 +1237,40 @@ body.flow .pz img{height:auto}
 body.flow .pz-side figure{flex:none}
 body.flow .expl-ov .xo-n{font-size:40px} body.flow .expl-ov .xo-t{font-size:28px}
 .clus{align-items:start}
+
+
+/* ---------- 15 páginas (02/12/2026): peças em dupla, pack de entrega e cronograma genérico ---------- */
+.pz-blk{display:grid;gap:8px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.pz-note{font-size:15px;line-height:1.45;color:var(--muted);margin:0}
+.pack{display:grid;grid-template-columns:860px 1fr;gap:44px;margin-top:18px;height:600px}
+.pk-vis{position:relative;min-width:0}
+.pk{position:absolute;margin:0;border-radius:14px;overflow:hidden;background:#fbfaf6;box-shadow:0 26px 60px rgba(0,0,0,.5);border:1px solid rgba(254,245,168,.14)}
+.pk img{width:100%;height:100%;object-fit:cover;display:block;cursor:zoom-in}
+.pk-eng{left:0;top:26px;width:400px;height:517px;rotate:-5deg}
+.pk-eng img{object-fit:contain}
+.pk-arte{left:318px;top:0;width:392px;height:291px;rotate:4deg}
+.pk-mock{left:452px;top:262px;width:272px;height:340px;rotate:-3deg}
+.pk-ar{left:652px;top:40px;width:196px;height:424px;rotate:6deg;border-radius:30px;border:7px solid #0d0806;background:#0d0806}
+.pk-tag{position:absolute;left:12px;top:12px;font-family:var(--f-mono);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;background:var(--yellow);color:var(--green);padding:5px 10px;border-radius:99px;pointer-events:none}
+.pk-list{list-style:none;margin:0;padding:0;display:grid;gap:4px;align-content:center}
+.pk-list li{display:grid;gap:4px;padding:13px 0;border-bottom:1px solid var(--line)}
+.pk-list b{font-family:var(--f-head);font-weight:600;font-size:24px;color:var(--yellow);letter-spacing:-.01em}
+.pk-list span{font-size:16.5px;color:var(--muted);line-height:1.4}
+.gantt{margin-top:22px;display:grid;gap:0}
+.g-row{display:grid;grid-template-columns:330px repeat(10,1fr);align-items:center;min-height:60px;border-bottom:1px solid var(--line);background:repeating-linear-gradient(90deg,transparent 0,transparent calc((100% - 330px)/10 - 1px),rgba(254,245,168,.05) calc((100% - 330px)/10 - 1px),rgba(254,245,168,.05) calc((100% - 330px)/10)) 330px 0/calc(100% - 330px) 100% no-repeat}
+.g-head{min-height:30px;border-bottom:1px solid rgba(254,245,168,.22)}
+.g-head i{grid-row:1;font-style:normal;font-family:var(--f-mono);font-size:13px;letter-spacing:.12em;color:var(--muted);text-align:center}
+.g-lab{grid-column:1;grid-row:1;display:grid;gap:2px;padding-right:18px}
+.g-lab b{font-size:18px;font-weight:600;line-height:1.2}
+.g-lab small{font-size:13.5px;color:var(--muted);line-height:1.3}
+.g-bar{grid-row:1;height:20px;margin:0 4px;border-radius:99px;background:linear-gradient(90deg,var(--yellow),#f5b900);position:relative;box-shadow:0 0 18px rgba(255,210,31,.25)}
+.g-bar.cont{background:repeating-linear-gradient(90deg,var(--yellow) 0 12px,transparent 12px 20px);box-shadow:none}
+.g-gate{position:absolute;right:-4px;top:-21px;white-space:nowrap;font-style:normal;font-family:var(--f-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--yellow)}
+.g-gate::before{content:"◆ "}
+.g-note{margin-top:14px;font-size:14.5px;color:var(--faint);max-width:900px}
+body.flow .pack{grid-template-columns:1fr;height:auto}
+body.flow .pk-vis{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+body.flow .pk{position:relative;left:auto;top:auto;width:auto;height:280px;rotate:0deg}
+body.flow .g-row{grid-template-columns:110px repeat(10,1fr);background:none}
+body.flow .g-lab small{display:none} body.flow .g-lab b{font-size:13px}
+body.flow .g-gate{display:none}
