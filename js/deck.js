@@ -208,8 +208,10 @@
     a: { src: ROOT + 'assets/models/cep-p02-display-maior.glb', dim: 'Display maior<br>75 × 36 × 155 cm · 48 frascos', alt: 'P02 display maior de papelão em favo, com 6 células e testeira de frango, logo e salada' },
     b: { src: ROOT + 'assets/models/cep-p01-display-ilha.glb', dim: 'Display ilha<br>52 × 36 × 142 cm · 32 frascos', alt: 'P01 display ilha de papelão em favo, frango de um lado e salada do outro' },
     c: { src: ROOT + 'assets/models/cep-p04-faixa-gondola.glb', dim: 'Faixa de gôndola + stoppers<br>faixa 90 cm · stoppers 17 × 32 cm', alt: 'P04 faixa de gôndola com meio prato e dois stoppers em forma de frasco' },
-    d: { src: ROOT + 'assets/models/cep-p03-satelite-cross.glb', dim: 'Satélite cross-category<br>75 × Ø46 × 152 cm · 8 frascos', alt: 'P03 satélite com base de aço e pequenos favos de polionda' }
+    d: { src: ROOT + 'assets/models/cep-p03-satelite-cross.glb', dim: 'Satélite cross-category<br>75 × Ø46 × 152 cm · 8 frascos', alt: 'P03 satélite com base de aço e pequenos favos de polionda' },
+    e: { src: ROOT + 'assets/models/cep-enxoval.glb', dim: 'Enxoval completo<br>corredor de 2,8 × 1,6 m', alt: 'Enxoval completo: gôndola com a faixa, display ilha, display maior e satélite' }
   };
+  const AR_PAGINA = 'https://projetos.75lab.com.br/ar/cepera-enxoval/', AR_MODELO = { a: 'maior', b: 'ilha', c: 'faixa', d: 'satelite', e: 'enxoval' };
   let mvLoaded = false, mv = null;
   function loadMV() {
     if (mvLoaded || idx3d < 0) return; mvLoaded = true;
@@ -234,7 +236,7 @@
   let currentModel = 'a', qrDone = '';
   function setupQR(force) {
     const box = $('#qrBox'); if (!box || !window.qrcode) { if (box && !window.qrcode) setTimeout(setupQR, 400); return; }
-    const url = new URL(ROOT + 'ar.html?m=' + currentModel, location.href).href;
+    const url = AR_PAGINA + '?modelo=' + (AR_MODELO[currentModel] || 'ilha');   // página de AR do enxoval (repo ar), com USDZ para o iPhone
     if (qrDone === url && !force) return; qrDone = url;
     const q = qrcode(0, 'M'); q.addData(url); q.make();
     box.innerHTML = q.createSvgTag({ cellSize: 6, margin: 0, scalable: true });
