@@ -73,7 +73,7 @@ cd cepera && python3 tools/build_models.py
 
 ## Pendências e validações
 
-- **Apresentador:** nome, cargo, e-mail e telefone estão como `[preencher]` na última tela.
+- **Apresentador:** Daniel Coimbra, sócio diretor (dados na última tela das duas apresentações).
 - **Linha do produto:** o planejamento cita Mostarda com Mel na linha *Mais Sabor*; a página do produto no site a descreve como “linha Sabores Cepêra” (nome que aparece no rótulo). Confirmar com a marca.
 - **Exemplos de comunicação** (“Vai com a salada…”, “Vai com o salmão do jantar”, “Vai com a asinha do fim de semana”) são ilustrativos, sujeitos à aprovação da Cepêra.
 - **Modelos 3D:** volumetria conceitual; medidas, materiais e carga dependem de levantamento e protótipo. Dimensões, GTIN e caixa de embarque do produto ainda não obtidos.
