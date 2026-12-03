@@ -1274,3 +1274,7 @@ body.flow .pk{position:relative;left:auto;top:auto;width:auto;height:280px;rotat
 body.flow .g-row{grid-template-columns:110px repeat(10,1fr);background:none}
 body.flow .g-lab small{display:none} body.flow .g-lab b{font-size:13px}
 body.flow .g-gate{display:none}
+
+/* cartela da 75 LAB com os dois endereços e as inscrições (03/12/2026): mais compacta para caber com as fontes */
+.inst{grid-template-columns:1.5fr 1fr .85fr}
+.inst dl{font-size:15.5px;line-height:1.32;gap:7px 14px}
